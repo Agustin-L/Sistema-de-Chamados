@@ -1,15 +1,15 @@
 {
   "Files": [
     {
-      "Id": "C:\\Users\\Administrador\\Downloads\\Sistema De Chamados\\wwwroot\\index.html",
+      "Id": "C:\\Users\\Administrador\\Downloads\\chamados_api\\wwwroot\\index.html",
       "PackagePath": "staticwebassets\\index.html"
     },
     {
-      "Id": "C:\\Users\\Administrador\\Downloads\\Sistema De Chamados\\wwwroot\\script.js",
+      "Id": "C:\\Users\\Administrador\\Downloads\\chamados_api\\wwwroot\\script.js",
       "PackagePath": "staticwebassets\\script.js"
     },
     {
-      "Id": "C:\\Users\\Administrador\\Downloads\\Sistema De Chamados\\wwwroot\\style.css",
+      "Id": "C:\\Users\\Administrador\\Downloads\\chamados_api\\wwwroot\\style.css",
       "PackagePath": "staticwebassets\\style.css"
     },
     {

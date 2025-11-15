@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "pgsZ08f5GMnbCBkLPCpTD9vh6JUj5adnQpvolsPC+A0=",
+  "Hash": "cE7TYUJ0pEpBshda7hjuf/KpvL/6ukcjzk73oC8+wqY=",
   "Source": "ChamadosApi",
   "BasePath": "_content/ChamadosApi",
   "Mode": "Default",
@@ -10,17 +10,17 @@
     {
       "Name": "ChamadosApi\\wwwroot",
       "Source": "ChamadosApi",
-      "ContentRoot": "C:\\Users\\Administrador\\Downloads\\Sistema De Chamados\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\Administrador\\Downloads\\chamados_api\\wwwroot\\",
       "BasePath": "_content/ChamadosApi",
       "Pattern": "**"
     }
   ],
   "Assets": [
     {
-      "Identity": "C:\\Users\\Administrador\\Downloads\\Sistema De Chamados\\wwwroot\\index.html",
+      "Identity": "C:\\Users\\Administrador\\Downloads\\chamados_api\\wwwroot\\index.html",
       "SourceId": "ChamadosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\Administrador\\Downloads\\Sistema De Chamados\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\Administrador\\Downloads\\chamados_api\\wwwroot\\",
       "BasePath": "_content/ChamadosApi",
       "RelativePath": "index.html",
       "AssetKind": "All",
@@ -36,10 +36,10 @@
       "OriginalItemSpec": "wwwroot\\index.html"
     },
     {
-      "Identity": "C:\\Users\\Administrador\\Downloads\\Sistema De Chamados\\wwwroot\\script.js",
+      "Identity": "C:\\Users\\Administrador\\Downloads\\chamados_api\\wwwroot\\script.js",
       "SourceId": "ChamadosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\Administrador\\Downloads\\Sistema De Chamados\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\Administrador\\Downloads\\chamados_api\\wwwroot\\",
       "BasePath": "_content/ChamadosApi",
       "RelativePath": "script.js",
       "AssetKind": "All",
@@ -55,10 +55,10 @@
       "OriginalItemSpec": "wwwroot\\script.js"
     },
     {
-      "Identity": "C:\\Users\\Administrador\\Downloads\\Sistema De Chamados\\wwwroot\\style.css",
+      "Identity": "C:\\Users\\Administrador\\Downloads\\chamados_api\\wwwroot\\style.css",
       "SourceId": "ChamadosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\Administrador\\Downloads\\Sistema De Chamados\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\Administrador\\Downloads\\chamados_api\\wwwroot\\",
       "BasePath": "_content/ChamadosApi",
       "RelativePath": "style.css",
       "AssetKind": "All",
